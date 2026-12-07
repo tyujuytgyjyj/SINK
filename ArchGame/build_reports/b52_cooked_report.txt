@@ -1,0 +1,15 @@
+=== ArchGame Phase 6 Asset Pipeline Report ===
+Source: /working_dir/c_1f23f37a1d6cfc51/artifacts/file_generation/ttl=63d/intermediate/tmp_b52_glb
+Found 1 raw .glb file(s)
+
+[OK] aircraft_b52h <- boeing_b-52_stratofortress.glb
+     Usage: Flyable B-52H Stratofortress visual mesh (uses Phase 5 flight model)
+     LOD tris: LOD0=16546 | LOD1=1351 | LOD2=918 | glass=70
+     Bounds (m): X=56.0 Y=11.14 Z=48.8 | Proxy boxes: 6
+     Textures: 512x512, 1024x1024, 1024x1024, 1024x1024, 256x256, 256x256, 512x512, 512x512, 256x256, 256x256, 256x256, 1024x1024, 1024x1024, 1024x1024, 1024x1024, 1024x1024, 256x256, 512x512, 1024x1024, 1024x1024
+     Packed size: 389.3 KB (uncompressed 834.5 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for aircraft_b52h
+
+[MISSING - WILL USE PROCEDURAL FALLBACK] (15 roles): ordnance_rocket_122, ordnance_icbm, ordnance_mk82, weapon_rpg7_anim, weapon_rpg7, ordnance_pg7v, weapon_ak47, veh_bm21, veh_humvee, veh_yukon_03, veh_yukon, veh_savana, char_terrorist, prop_container, prop_plant
+
+TOTAL PAK: 1 assets, 389.4 KB -> /working_dir/c_1f23f37a1d6cfc51/artifacts/file_generation/ttl=63d/intermediate/archgame_p5/ArchGame/data/models.pak

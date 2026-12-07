@@ -1,0 +1,42 @@
+=== ArchGame Phase 6 Asset Pipeline Report ===
+Source: artifacts/file_generation/ttl=63d/intermediate/archgame_p5/ArchGame/tools/assetpack/test_data
+Found 6 raw .glb file(s)
+
+[OK] weapon_ak47 <- ak_47_assault_rifle.glb
+     Usage: AK-47 assault rifle view-model & world-model
+     LOD tris: LOD0=48 | LOD1=12 | LOD2=48 | glass=0
+     Bounds (m): X=0.03 Y=0.14 Z=0.88 | Proxy boxes: 1
+     Textures: none (solid PBR)
+     Detected parts: muzzle(muzzle), grip(grip)
+     Packed size: 0.9 KB (uncompressed 7.0 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for weapon_ak47
+[OK] aircraft_b52h <- boeing_b-52_stratofortress_sample.glb
+     Usage: Flyable B-52H Stratofortress visual mesh (uses Phase 5 flight model)
+     LOD tris: LOD0=60 | LOD1=16 | LOD2=8 | glass=12
+     Bounds (m): X=56.0 Y=4.7 Z=48.0 | Proxy boxes: 6
+     Textures: none (solid PBR)
+     Detected parts: bomb_bay(bomb_bay_door), gear(gear_front)
+     Packed size: 1.3 KB (uncompressed 6.1 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for aircraft_b52h
+[OK] veh_humvee <- low_poly_humvee_free.glb
+     Usage: Drivable Tactical 4x4 Humvee
+     LOD tris: LOD0=84 | LOD1=32 | LOD2=28 | glass=12
+     Bounds (m): X=2.73 Y=1.66 Z=5.35 | Proxy boxes: 6
+     Textures: none (solid PBR)
+     Detected parts: wheel(wheel_fl), wheel(wheel_fr), wheel(wheel_rl), wheel(wheel_rr), light(headlight_l), exhaust(exhaust)
+     Packed size: 1.9 KB (uncompressed 8.7 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for veh_humvee
+[SKIP] military_aircraft_hangar.glb (matched skip_patterns: tree or map building)
+[OK] char_terrorist <- terrorist.glb
+     Usage: Enemy tactical bot character model
+     LOD tris: LOD0=36 | LOD1=36 | LOD2=36 | glass=0
+     Bounds (m): X=0.48 Y=1.78 Z=0.27 | Proxy boxes: 3
+     Textures: none (solid PBR)
+     Rig/Anims: skin=True clips=['walk']
+     Packed size: 0.6 KB (uncompressed 7.3 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for char_terrorist
+[SKIP] tropical_coconut_palm_3d_model_free.glb (matched skip_patterns: tree or map building)
+
+[MISSING - WILL USE PROCEDURAL FALLBACK] (14 roles): ordnance_rocket_122, ordnance_icbm, ordnance_mk82, weapon_rpg7_anim, weapon_rpg7, ordnance_pg7v, veh_bm21, veh_yukon_03, veh_yukon, veh_savana, boat_police, boat_yacht, prop_container, prop_plant
+
+TOTAL PAK: 4 assets, 4.9 KB -> artifacts/file_generation/ttl=63d/intermediate/archgame_p5/ArchGame/tools/assetpack/test_data/test_models.pak

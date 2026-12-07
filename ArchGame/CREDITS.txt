@@ -1,0 +1,20 @@
+ArchGame 3D Model Credits (generated from assets_src/models/manifest.json)
+
+- veh_bm21: Author=TBD | Source=TBD | License=TBD
+- veh_yukon_03: Author=TBD | Source=TBD | License=TBD
+- weapon_ak47: Author=TBD | Source=TBD | License=TBD
+- aircraft_b52h: Author=TBD | Source=TBD | License=TBD
+- veh_savana: Author=TBD | Source=TBD | License=TBD
+- veh_yukon: Author=TBD | Source=TBD | License=TBD
+- veh_humvee: Author=TBD | Source=TBD | License=TBD
+- ordnance_icbm: Author=TBD | Source=TBD | License=TBD
+- ordnance_rocket_122: Author=TBD | Source=TBD | License=TBD
+- weapon_rpg7_anim: Author=TBD | Source=TBD | License=TBD
+- weapon_rpg7: Author=TBD | Source=TBD | License=TBD
+- prop_container: Author=TBD | Source=TBD | License=TBD
+- char_terrorist: Author=TBD | Source=TBD | License=TBD
+- ordnance_pg7v: Author=TBD | Source=TBD | License=TBD
+- ordnance_mk82: Author=TBD | Source=TBD | License=TBD
+
+UI font: Anonymous Pro Bold, Copyright (c) 2009 Mark Simonson, SIL Open Font License 1.1
+  (https://openfontlicense.org). Rasterised into src/ui/UiFont.h by tools/fontgen/make_ui_font.py.

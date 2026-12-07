@@ -1,0 +1,3 @@
+# PRIVATE ID MAP (DO NOT SHIP IN RELEASE ZIP)
+# opaque_id_hex | role_hash_hex | role | original_file
+0x51f55ac9e5345dc7 | 0xb5e9f8b6f5b897c7 | aircraft_b52h | boeing_b-52_stratofortress.glb

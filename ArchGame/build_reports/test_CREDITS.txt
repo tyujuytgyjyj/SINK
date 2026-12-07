@@ -1,0 +1,6 @@
+ArchGame 3D Model Credits (generated from assets_src/models/manifest.json)
+
+- weapon_ak47: Author=TBD | Source=TBD | License=TBD
+- aircraft_b52h: Author=TBD | Source=TBD | License=TBD
+- veh_humvee: Author=TBD | Source=TBD | License=TBD
+- char_terrorist: Author=TBD | Source=TBD | License=TBD

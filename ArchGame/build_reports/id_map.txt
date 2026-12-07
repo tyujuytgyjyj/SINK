@@ -1,0 +1,17 @@
+# PRIVATE ID MAP (DO NOT SHIP IN RELEASE ZIP)
+# opaque_id_hex | role_hash_hex | role | original_file
+0x0f88d5f13346be83 | 0x744e998bc208e121 | veh_bm21 | -21___bm-21_grad.glb
+0xa64e96d758736995 | 0x1e1b87a10ffdcaf3 | veh_yukon_03 | 2003_gmc_yukon.glb
+0xa8be88156f9dcef3 | 0xc25b1d070e62340b | weapon_ak47 | ak_47_assault_rifle.glb
+0x51f55ac9e5345dc7 | 0xb5e9f8b6f5b897c7 | aircraft_b52h | boeing_b-52_stratofortress.glb
+0x4ad7fd79e8bd953c | 0x26199b323d34e209 | veh_savana | gmc_savana_2003.glb
+0xcafb7cb34f7d684d | 0x406f7bf8c150e9ed | veh_yukon | gmc_yukon.glb
+0x1717bc80782a1d41 | 0x3f88cd5f7fd1d563 | veh_humvee | low_poly_humvee_free.glb
+0xe14b72522897de93 | 0x6ad806876bd7141f | ordnance_icbm | missile.glb
+0xbbca6aead9b4c5d9 | 0xde455c3b9a9a304a | ordnance_rocket_122 | rocket_122mm_game_prop_v2.glb
+0xa83f680511087d04 | 0xb02c421c448b468a | weapon_rpg7_anim | rpg-7-animated.glb
+0x8f214b5ce89de59b | 0xdf56f966f35310ae | weapon_rpg7 | rpg-7.glb
+0xa205916d3cc7844d | 0xc605d8921a301db8 | prop_container | shipping_container.glb
+0x7c93bb82667942d8 | 0xbba38a02cd5d50b4 | char_terrorist | terrorist.glb
+0x7e5c3184f5d11d03 | 0xdae4cbc1d029c0ea | ordnance_pg7v | urpg7d.glb
+0x548965dfd9d5273a | 0xdac3bb63c5a41a70 | ordnance_mk82 | us_500_lb_ldgp_mk_82_bomb_war_thunder.glb

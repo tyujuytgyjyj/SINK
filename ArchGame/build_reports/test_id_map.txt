@@ -1,0 +1,6 @@
+# PRIVATE ID MAP (DO NOT SHIP IN RELEASE ZIP)
+# opaque_id_hex | role_hash_hex | role | original_file
+0xa8be88156f9dcef3 | 0xc25b1d070e62340b | weapon_ak47 | ak_47_assault_rifle.glb
+0xf4a9df8805733a38 | 0xb5e9f8b6f5b897c7 | aircraft_b52h | boeing_b-52_stratofortress_sample.glb
+0x1717bc80782a1d41 | 0x3f88cd5f7fd1d563 | veh_humvee | low_poly_humvee_free.glb
+0x7c93bb82667942d8 | 0xbba38a02cd5d50b4 | char_terrorist | terrorist.glb

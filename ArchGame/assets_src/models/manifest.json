@@ -1,0 +1,310 @@
+{
+  "_comment": "Map raw GLB files in assets_src/models/ to game roles. Edit scale, forward, skip, part_overrides, or credits without recompiling, then run pack_models.bat.",
+  "skip_patterns": [
+    "tree",
+    "palm",
+    "cedar",
+    "pine",
+    "oak",
+    "conifer",
+    "spruce",
+    "birch",
+    "hangar",
+    "control_tower",
+    "fuel_tank",
+    "building",
+    "skyscraper",
+    "tower",
+    "boat",
+    "yacht"
+  ],
+  "texture_max_large": 2048,
+  "texture_max_small": 1024,
+  "assets": [
+    {
+      "role": "aircraft_b52h",
+      "match": [
+        "boeing_b-52",
+        "b-52",
+        "b52"
+      ],
+      "category": "aircraft",
+      "usage": "Flyable B-52H Stratofortress visual mesh (uses Phase 5 flight model)",
+      "target_size": 56.0,
+      "size_axis": "x",
+      "forward": "-z",
+      "ground_pivot": true,
+      "offset": [
+        0.0,
+        0.8,
+        -3.0
+      ],
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {},
+      "y_offset": -2.76
+    },
+    {
+      "role": "ordnance_rocket_122",
+      "match": [
+        "rocket_122mm",
+        "122mm"
+      ],
+      "category": "ordnance",
+      "usage": "BM-21 Grad 122mm rocket projectile",
+      "target_size": 2.87,
+      "size_axis": "max",
+      "forward": "+z",
+      "ground_pivot": false,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "ordnance_icbm",
+      "match": [
+        "missile",
+        "icbm",
+        "minuteman"
+      ],
+      "category": "ordnance",
+      "usage": "ICBM LGM-30G Minuteman III silo missile",
+      "target_size": 19.0,
+      "size_axis": "y",
+      "forward": "+y",
+      "ground_pivot": true,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "ordnance_mk82",
+      "match": [
+        "mk_82",
+        "mk82",
+        "500_lb"
+      ],
+      "category": "ordnance",
+      "usage": "MK-82 500 lb aerial bomb for B-52 and jets",
+      "target_size": 2.2,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": false,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "weapon_rpg7_anim",
+      "match": [
+        "rpg-7-animated",
+        "rpg7_anim"
+      ],
+      "category": "weapon",
+      "usage": "RPG-7 animated first-person view-model",
+      "target_size": 1.15,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": false,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "weapon_rpg7",
+      "match": [
+        "rpg-7",
+        "rpg7"
+      ],
+      "category": "weapon",
+      "usage": "RPG-7 world-model / fallback launcher",
+      "target_size": 1.05,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": false,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "ordnance_pg7v",
+      "match": [
+        "urpg7d",
+        "pg7v",
+        "pg-7"
+      ],
+      "category": "ordnance",
+      "usage": "RPG-7 PG-7V rocket warhead projectile",
+      "target_size": 0.95,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": false,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "weapon_ak47",
+      "match": [
+        "ak_47",
+        "ak-47",
+        "ak47"
+      ],
+      "category": "weapon",
+      "usage": "AK-47 assault rifle view-model & world-model",
+      "target_size": 0.88,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": false,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "veh_bm21",
+      "match": [
+        "bm-21",
+        "bm21",
+        "grad"
+      ],
+      "category": "vehicle",
+      "usage": "Drivable BM-21 Grad 40-tube MLRS artillery truck",
+      "target_size": 8.6,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": true,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "veh_humvee",
+      "match": [
+        "humvee",
+        "hmmwv"
+      ],
+      "category": "vehicle",
+      "usage": "Drivable Tactical 4x4 Humvee",
+      "target_size": 5.35,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": true,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "veh_yukon_03",
+      "match": [
+        "2003_gmc_yukon"
+      ],
+      "category": "vehicle",
+      "usage": "Drivable & civilian traffic SUV (lightweight)",
+      "target_size": 5.2,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": true,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "veh_yukon",
+      "match": [
+        "gmc_yukon",
+        "yukon"
+      ],
+      "category": "vehicle",
+      "usage": "Drivable & traffic SUV",
+      "target_size": 5.2,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": true,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "veh_savana",
+      "match": [
+        "gmc_savana",
+        "savana"
+      ],
+      "category": "vehicle",
+      "usage": "Drivable & traffic utility van",
+      "target_size": 5.7,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": true,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "char_terrorist",
+      "match": [
+        "terrorist",
+        "militia",
+        "soldier"
+      ],
+      "category": "character",
+      "usage": "Enemy tactical bot character model",
+      "target_size": 1.78,
+      "size_axis": "y",
+      "forward": "+z",
+      "ground_pivot": true,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "prop_container",
+      "match": [
+        "shipping_container",
+        "container"
+      ],
+      "category": "prop",
+      "usage": "Port/airbase shipping container prop (destructible proxy)",
+      "target_size": 6.1,
+      "size_axis": "max",
+      "forward": "-z",
+      "ground_pivot": true,
+      "skip": false,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    },
+    {
+      "role": "prop_plant",
+      "match": [
+        "potted_plant",
+        "plant_02"
+      ],
+      "category": "prop",
+      "usage": "Small decorative potted plant prop (not a tree)",
+      "target_size": 1.1,
+      "size_axis": "y",
+      "forward": "+z",
+      "ground_pivot": true,
+      "author": "",
+      "source": "",
+      "license": "",
+      "part_overrides": {}
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+=== ArchGame Phase 6 Asset Pipeline Report ===
+Source: ArchGame\assets_src\models
+Found 22 raw .glb file(s)
+
+[OK] veh_bm21 <- -21___bm-21_grad.glb
+     Usage: Drivable BM-21 Grad 40-tube MLRS artillery truck
+     LOD tris: LOD0=114024 | LOD1=22272 | LOD2=14953 | glass=542
+     Bounds (m): X=3.59 Y=3.97 Z=8.6 | Proxy boxes: 6
+     Textures: 512x512, 512x512
+     [ARTICULATED VEHICLE] forward=-Z | chassis_tris=49150 | wheels=6 | pod=YES
+       wheel[0]: FRONT-STEER center=(-0.96,+0.74,-2.82) radius=0.74m tris=8904
+       wheel[1]: FRONT-STEER center=(+1.30,+0.74,-2.82) radius=0.74m tris=8904
+       wheel[2]: REAR-DRIVE  center=(-0.96,+0.74,+1.23) radius=0.74m tris=8904
+       wheel[3]: REAR-DRIVE  center=(+1.30,+0.74,+1.23) radius=0.74m tris=8904
+       wheel[4]: REAR-DRIVE  center=(-0.96,+0.74,+2.84) radius=0.74m tris=8904
+       wheel[5]: REAR-DRIVE  center=(+1.30,+0.74,+2.84) radius=0.74m tris=8904
+     Packed size: 5137.1 KB (uncompressed 12525.1 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for veh_bm21
+[OK] veh_yukon_03 <- 2003_gmc_yukon.glb
+     Usage: Drivable & civilian traffic SUV (lightweight)
+     LOD tris: LOD0=7995 | LOD1=2038 | LOD2=1428 | glass=332
+     Bounds (m): X=2.4 Y=1.9 Z=5.2 | Proxy boxes: 6
+     Textures: 512x512, 256x256, 512x512, 32x32, 16x16, 16x16, 256x256, 512x512, 128x64, 128x128, 128x128, 64x64
+     [ARTICULATED VEHICLE] forward=-Z | chassis_tris=4619 | wheels=4 | pod=NO
+       wheel[0]: FRONT-STEER center=(-0.81,+0.39,-1.69) radius=0.39m tris=844
+       wheel[1]: REAR-DRIVE  center=(-0.81,+0.39,+1.40) radius=0.39m tris=844
+       wheel[2]: REAR-DRIVE  center=(+0.81,+0.39,+1.40) radius=0.39m tris=844
+       wheel[3]: FRONT-STEER center=(+0.81,+0.39,-1.69) radius=0.39m tris=844
+     Rig/Anims: skin=True clips=[]
+     Packed size: 403.6 KB (uncompressed 854.1 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for veh_yukon_03
+[SKIP] air_traffic_control_tower.glb (matched skip_patterns: tree or map building)
+[OK] weapon_ak47 <- ak_47_assault_rifle.glb
+     Usage: AK-47 assault rifle view-model & world-model
+     LOD tris: LOD0=9691 | LOD1=698 | LOD2=340 | glass=0
+     Bounds (m): X=0.06 Y=0.22 Z=0.88 | Proxy boxes: 1
+     Textures: 4096x4096, 4096x4096, 4096x4096
+     Packed size: 181.3 KB (uncompressed 412.1 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for weapon_ak47
+[OK] aircraft_b52h <- boeing_b-52_stratofortress.glb
+     Usage: Flyable B-52H Stratofortress visual mesh (uses Phase 5 flight model)
+     LOD tris: LOD0=16546 | LOD1=1351 | LOD2=918 | glass=70
+     Bounds (m): X=56.0 Y=11.14 Z=48.8 | Proxy boxes: 6
+     Textures: 512x512, 1024x1024, 1024x1024, 1024x1024, 256x256, 256x256, 512x512, 512x512, 256x256, 256x256, 256x256, 1024x1024, 1024x1024, 1024x1024, 1024x1024, 1024x1024, 256x256, 512x512, 1024x1024, 1024x1024
+     Packed size: 389.3 KB (uncompressed 834.5 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for aircraft_b52h
+[OK] veh_savana <- gmc_savana_2003.glb
+     Usage: Drivable & traffic utility van
+     LOD tris: LOD0=178912 | LOD1=23270 | LOD2=15525 | glass=7760
+     Bounds (m): X=2.34 Y=2.14 Z=5.7 | Proxy boxes: 6
+     Textures: none (solid PBR)
+     [ARTICULATED VEHICLE] forward=-Z | chassis_tris=120160 | wheels=4 | pod=NO
+       wheel[0]: REAR-DRIVE  center=(+0.83,+0.37,+1.65) radius=0.37m tris=14688
+       wheel[1]: FRONT-STEER center=(+0.83,+0.37,-1.87) radius=0.37m tris=14688
+       wheel[2]: REAR-DRIVE  center=(-0.84,+0.37,+1.65) radius=0.37m tris=14688
+       wheel[3]: FRONT-STEER center=(-0.84,+0.37,-1.87) radius=0.37m tris=14688
+     Rig/Anims: skin=False clips=['OpenSide', 'OpenBack', 'OpenDoors']
+     Packed size: 4731.3 KB (uncompressed 14341.4 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for veh_savana
+[OK] veh_yukon <- gmc_yukon.glb
+     Usage: Drivable & traffic SUV
+     LOD tris: LOD0=357872 | LOD1=40778 | LOD2=32601 | glass=28201
+     Bounds (m): X=2.38 Y=1.9 Z=5.2 | Proxy boxes: 6
+     Textures: 128x128, 1024x1024, 256x256, 512x512, 256x256, 512x256, 32x32, 512x512, 1024x1024, 1024x1024, 512x512, 128x128, 512x512, 16x16, 16x16, 1024x1024, 512x512, 512x512, 512x512, 128x128, 512x512, 512x256, 512x256, 32x32, 32x32, 32x32, 1024x1024, 32x32, 32x32, 512x512, 1024x1024, 512x512, 32x32, 1024x512, 512x512, 512x512, 512x512, 512x512, 1024x1024, 512x512, 512x512, 256x256, 512x256, 512x256, 256x256, 256x256, 32x512, 32x512, 128x128, 1024x512, 1024x1024
+     [ARTICULATED VEHICLE] forward=-Z | chassis_tris=336807 | wheels=4 | pod=NO
+       wheel[0]: FRONT-STEER center=(-0.83,+0.43,-1.66) radius=0.43m tris=14585
+       wheel[1]: FRONT-STEER center=(+0.83,+0.43,-1.66) radius=0.43m tris=2160
+       wheel[2]: REAR-DRIVE  center=(-0.84,+0.43,+1.33) radius=0.43m tris=2160
+       wheel[3]: REAR-DRIVE  center=(+0.84,+0.43,+1.33) radius=0.43m tris=2160
+     Packed size: 14251.9 KB (uncompressed 26046.7 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for veh_yukon
+[SKIP] large_super_yacht__boat.glb (matched skip_patterns: tree or map building)
+[OK] veh_humvee <- low_poly_humvee_free.glb
+     Usage: Drivable Tactical 4x4 Humvee
+     LOD tris: LOD0=8148 | LOD1=3173 | LOD2=2326 | glass=0
+     Bounds (m): X=3.09 Y=2.28 Z=5.35 | Proxy boxes: 1
+     Textures: 64x64
+     [ARTICULATED VEHICLE] forward=-Z | chassis_tris=7044 | wheels=4 | pod=NO
+       wheel[0]: FRONT-STEER center=(+1.25,+0.55,-1.90) radius=0.55m tris=276
+       wheel[1]: REAR-DRIVE  center=(+1.25,+0.55,+1.79) radius=0.55m tris=276
+       wheel[2]: FRONT-STEER center=(-0.89,+0.55,-1.90) radius=0.55m tris=276
+       wheel[3]: REAR-DRIVE  center=(-0.89,+0.55,+1.79) radius=0.55m tris=276
+     Packed size: 337.8 KB (uncompressed 1194.0 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for veh_humvee
+[SKIP] military_aircraft_hangar.glb (matched skip_patterns: tree or map building)
+[OK] ordnance_icbm <- missile.glb
+     Usage: ICBM LGM-30G Minuteman III silo missile
+     LOD tris: LOD0=29472 | LOD1=1210 | LOD2=728 | glass=0
+     Bounds (m): X=1.73 Y=19.0 Z=1.69 | Proxy boxes: 6
+     Textures: none (solid PBR)
+     Rig/Anims: skin=False clips=['Stage_Separation_Sequence']
+     Packed size: 276.5 KB (uncompressed 1254.0 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for ordnance_icbm
+[SKIP] police_boat.glb (matched skip_patterns: tree or map building)
+[OK] ordnance_rocket_122 <- rocket_122mm_game_prop_v2.glb
+     Usage: BM-21 Grad 122mm rocket projectile
+     LOD tris: LOD0=23248 | LOD1=244 | LOD2=114 | glass=0
+     Bounds (m): X=0.2 Y=0.2 Z=2.87 | Proxy boxes: 6
+     Textures: 4096x1024, 4096x1024, 4096x1024, 2048x1024, 2048x1024, 2048x1024
+     Detected parts: exhaust(Nozzle_Block), exhaust(Nozzle_Interior)
+     [ARTICULATED VEHICLE] forward=-Z | chassis_tris=23168 | wheels=0 | pod=NO
+     Packed size: 363.0 KB (uncompressed 1354.7 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for ordnance_rocket_122
+[OK] weapon_rpg7_anim <- rpg-7-animated.glb
+     Usage: RPG-7 animated first-person view-model
+     LOD tris: LOD0=4532 | LOD1=244 | LOD2=194 | glass=0
+     Bounds (m): X=0.1 Y=0.23 Z=1.15 | Proxy boxes: 2
+     Textures: 2048x2048, 2048x2048, 2048x2048, 4096x4096, 4096x4096, 4096x4096
+     Rig/Anims: skin=False clips=['Fire_Reload']
+     Packed size: 81.5 KB (uncompressed 201.2 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for weapon_rpg7_anim
+[OK] weapon_rpg7 <- rpg-7.glb
+     Usage: RPG-7 world-model / fallback launcher
+     LOD tris: LOD0=4532 | LOD1=244 | LOD2=194 | glass=0
+     Bounds (m): X=0.09 Y=0.21 Z=1.05 | Proxy boxes: 2
+     Textures: 2048x2048, 2048x2048, 2048x2048, 4096x4096, 4096x4096, 4096x4096
+     Packed size: 81.7 KB (uncompressed 201.2 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for weapon_rpg7
+[SKIP] rusty_airbase_fuel_tank.glb (matched skip_patterns: tree or map building)
+[OK] prop_container <- shipping_container.glb
+     Usage: Port/airbase shipping container prop (destructible proxy)
+     LOD tris: LOD0=1356 | LOD1=56 | LOD2=60 | glass=0
+     Bounds (m): X=2.26 Y=2.27 Z=6.1 | Proxy boxes: 6
+     Textures: 2048x2048, 2048x2048, 2048x2048
+     Packed size: 21.9 KB (uncompressed 70.9 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for prop_container
+[OK] char_terrorist <- terrorist.glb
+     Usage: Enemy tactical bot character model
+     LOD tris: LOD0=7035 | LOD1=1451 | LOD2=846 | glass=0
+     Bounds (m): X=1.32 Y=1.78 Z=0.41 | Proxy boxes: 4
+     Textures: 2048x2048, 2048x2048, 2048x2048, 1024x1024, 1024x1024, 1024x1024
+     Rig/Anims: skin=True clips=['Tpose&Idle']
+     Packed size: 143.5 KB (uncompressed 274.6 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for char_terrorist
+[SKIP] tropical_coconut_palm_3d_model_free.glb (matched skip_patterns: tree or map building)
+[OK] ordnance_pg7v <- urpg7d.glb
+     Usage: RPG-7 PG-7V rocket warhead projectile
+     LOD tris: LOD0=732 | LOD1=104 | LOD2=40 | glass=0
+     Bounds (m): X=0.12 Y=0.12 Z=0.95 | Proxy boxes: 1
+     Textures: 2048x2048, 2048x2048, 2048x2048
+     Packed size: 15.6 KB (uncompressed 39.2 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for ordnance_pg7v
+[OK] ordnance_mk82 <- us_500_lb_ldgp_mk_82_bomb_war_thunder.glb
+     Usage: MK-82 500 lb aerial bomb for B-52 and jets
+     LOD tris: LOD0=2118 | LOD1=196 | LOD2=110 | glass=0
+     Bounds (m): X=2.2 Y=0.3 Z=0.27 | Proxy boxes: 1
+     Textures: 1024x1024, 1024x1024, 1024x1024
+     Packed size: 39.0 KB (uncompressed 83.5 KB)
+     [CREDITS WARN] Empty author/source/license in manifest.json for ordnance_mk82
+[SKIP] western_red_cedar_inspired_tree_-_spring_ver..glb (matched skip_patterns: tree or map building)
+
+[MISSING - WILL USE PROCEDURAL FALLBACK] (1 roles): prop_plant
+
+TOTAL PAK: 15 assets, 26455.5 KB -> data\models.pak
