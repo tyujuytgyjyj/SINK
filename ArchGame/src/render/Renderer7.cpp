@@ -202,8 +202,16 @@ void Renderer::syncMaterialTextures() {
         for (UINT sl = 0; sl < arraySlices; ++sl) {
             for (UINT m = 0; m < mipLevels; ++m) {
                 UINT dim = std::max(1u, td.tilePx >> m);
-                UINT pitch = dim * 4u;
-                size_t sz = (size_t)pitch * dim;
+                UINT pitch = 0;
+                size_t sz = 0;
+                if (td.isBc7) {
+                    UINT bx = (dim + 3u) / 4u;
+                    pitch = bx * 16u;
+                    sz = (size_t)pitch * bx;
+                } else {
+                    pitch = dim * 4u;
+                    sz = (size_t)pitch * dim;
+                }
                 if (off + sz > blob.size()) return false;
                 UINT idx = D3D11CalcSubresource(m, sl, mipLevels);
                 subs[idx].pSysMem = blob.data() + off;
@@ -230,12 +238,14 @@ void Renderer::syncMaterialTextures() {
         return SUCCEEDED(dev_->CreateShaderResourceView(tex.get(), &srvd, srv.put()));
     };
 
-    if (!uploadArray(td.map0, DXGI_FORMAT_R8G8B8A8_UNORM_SRGB, matAlbedoTex_, matAlbedoSrv_)) {
-        logf("textures: failed to create albedo Texture2DArray for tier %d", pakTier);
+    DXGI_FORMAT fmt0 = td.isBc7 ? DXGI_FORMAT_BC7_UNORM_SRGB : DXGI_FORMAT_R8G8B8A8_UNORM_SRGB;
+    DXGI_FORMAT fmt1 = td.isBc7 ? DXGI_FORMAT_BC7_UNORM      : DXGI_FORMAT_R8G8B8A8_UNORM;
+    if (!uploadArray(td.map0, fmt0, matAlbedoTex_, matAlbedoSrv_)) {
+        logf("textures: failed to create albedo Texture2DArray for tier %d (bc7=%d)", pakTier, td.isBc7 ? 1 : 0);
         return;
     }
     if (td.hasNormalMap && !td.map1.empty()) {
-        if (uploadArray(td.map1, DXGI_FORMAT_R8G8B8A8_UNORM, matNormalTex_, matNormalSrv_)) {
+        if (uploadArray(td.map1, fmt1, matNormalTex_, matNormalSrv_)) {
             activeTexHasNormals_ = true;
         }
     }

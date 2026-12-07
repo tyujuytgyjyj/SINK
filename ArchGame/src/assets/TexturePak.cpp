@@ -57,11 +57,16 @@ bool decompressBlob(const std::string& path, uint32_t offset, uint32_t compSize,
     return true;
 }
 
-size_t mipChainBytes(uint32_t sz, uint32_t mips) {
+size_t mipChainBytes(uint32_t sz, uint32_t mips, bool isBc7) {
     size_t total = 0;
     uint32_t s = sz;
     for (uint32_t m = 0; m < mips; ++m) {
-        total += (size_t)s * s * 4;
+        if (isBc7) {
+            uint32_t bx = (s + 3u) / 4u;
+            total += (size_t)bx * bx * 16u;
+        } else {
+            total += (size_t)s * s * 4u;
+        }
         if (s > 1) s >>= 1;
     }
     return total;
@@ -131,8 +136,10 @@ bool TexturePak::loadTier(int tier, TexTierData& out, std::string& err) const {
     if (!decompressBlob(path_, t.dataOffset, t.compressedSize, t.uncompressedSize, t.checksum, raw, err)) {
         return false;
     }
-    size_t oneMap = mipChainBytes(t.tilePx, t.mipCount) * t.sliceCount;
-    size_t expected = t.hasNormalMap ? oneMap * 2 : oneMap;
+    bool hasNrm = (t.hasNormalMap & 1u) != 0;
+    bool isBc7  = (t.hasNormalMap & 2u) != 0;
+    size_t oneMap = mipChainBytes(t.tilePx, t.mipCount, isBc7) * t.sliceCount;
+    size_t expected = hasNrm ? oneMap * 2 : oneMap;
     if (raw.size() != expected) {
         err = "texture tier payload size mismatch";
         return false;
@@ -141,7 +148,8 @@ bool TexturePak::loadTier(int tier, TexTierData& out, std::string& err) const {
     out.tilePx = t.tilePx;
     out.mipCount = t.mipCount;
     out.sliceCount = t.sliceCount;
-    out.hasNormalMap = (t.hasNormalMap != 0);
+    out.hasNormalMap = hasNrm;
+    out.isBc7 = isBc7;
     out.map0.assign(raw.begin(), raw.begin() + (ptrdiff_t)oneMap);
     if (out.hasNormalMap) {
         out.map1.assign(raw.begin() + (ptrdiff_t)oneMap, raw.end());

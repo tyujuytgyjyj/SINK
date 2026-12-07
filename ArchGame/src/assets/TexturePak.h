@@ -60,6 +60,7 @@ struct TexTierData {
     uint32_t mipCount = 0;
     uint32_t sliceCount = 0;
     bool hasNormalMap = false;
+    bool isBc7 = false;          // true = BC7 block-compressed (4x4x16 bytes), false = RGBA8
     std::vector<uint8_t> map0;   // albedo.rgb (sRGB) + rough.a (linear), slice-major then mip-major
     std::vector<uint8_t> map1;   // normal.xy (DX) + ao.b + height.a (high/ultra only)
     size_t gpuBytes() const { return map0.size() + map1.size(); }
